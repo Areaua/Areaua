@@ -1,6 +1,6 @@
 # Hi there, I'm Pavlo 👋
 
-Full-Stack Developer based in Gdynia, Poland 🇵🇱  
+Full-Stack Developer based in Gdansk, Poland 🇵🇱  
 Open to remote full-time and freelance work (Europe · US · global)
 
 ## 🛠 Tech I work with
